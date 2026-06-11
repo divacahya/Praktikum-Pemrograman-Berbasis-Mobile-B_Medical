@@ -1,4 +1,4 @@
-# flutter_application_diva
+# flutter_applisi_booking_dokter
 
 A new Flutter project.
 
