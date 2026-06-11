@@ -1,4 +1,4 @@
-# flutter_applisi_booking_dokter
+# flutter_aplikasi_booking_dokter
 
 A new Flutter project.
 
